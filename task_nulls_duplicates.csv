@@ -1,0 +1,51 @@
+OrderID,CustomerName,Product,City,Price,Quantity
+1,Arjun Saxena,Mouse,Jaipur,1410.31,5
+2,Yuvraj Kumar,Lamp,Bangalore,372.96,
+3,Diya Kapoor,Wallet,Kolkata,2897.8,6
+4,Myra Joshi,,Mumbai,2511.93,1
+5,Anika Gupta,Wallet,Mumbai,2356.51,3
+6,,Mouse,Pune,1956.85,4
+7,Arjun Saxena,Headphones,Kolkata,2993.2,1
+8,Aditya Iyer,Water Bottle,Chennai,186.28,5
+9,Dev Chopra,Pen,Chennai,1220.89,1
+10,Aarav Mehta,Water Bottle,Pune,2788.42,1
+11,Dev Chopra,Umbrella,Delhi,1742.1,2
+12,Reyansh Patel,Charger,Delhi,1002.51,1
+13,Saanvi Rao,Backpack,Pune,,1
+14,Myra Joshi,Mouse,Pune,1397.53,2
+15,Ishaan Nair,Umbrella,Kolkata,437.87,4
+16,Aarav Mehta,Headphones,Chennai,2993.92,1
+17,Dev Chopra,Wallet,Delhi,222.11,2
+18,,Notebook,Hyderabad,2507.84,4
+19,Vihaan Verma,Wallet,Pune,144.98,3
+20,Arjun Saxena,Backpack,Jaipur,2513.84,2
+21,Myra Joshi,Backpack,Chennai,2734.43,5
+22,Vihaan Verma,Backpack,Pune,2092.22,4
+23,Aisha Shah,Pen,,237.46,1
+24,Anika Gupta,Umbrella,Chennai,1320.36,5
+25,Yuvraj Kumar,Backpack,Delhi,466.56,4
+26,Aisha Shah,Wallet,Delhi,912.64,2
+27,Kabir Singh,Headphones,,1392.55,1
+28,Tara Malhotra,Mouse,Bangalore,367.36,2
+29,Aditya Iyer,Mouse,Bangalore,1810.64,1
+30,,Headphones,Mumbai,161.65,6
+31,Riya Sharma,Charger,Bangalore,2998.14,1
+32,Tara Malhotra,Notebook,Bangalore,2400.47,3
+33,Mira Agarwal,Pen,Kolkata,2838.29,1
+34,Rudra Pillai,Notebook,Kolkata,1199.61,1
+35,Kabir Singh,Pen,Delhi,2980.63,4
+36,Dev Chopra,Wallet,Jaipur,1377.52,
+37,Aarav Mehta,Headphones,Delhi,1494.77,2
+38,Saanvi Rao,Lamp,Jaipur,841.91,1
+39,Ishaan Nair,Wallet,Pune,1603.34,3
+40,Arjun Saxena,Lamp,Pune,1048.19,6
+41,Sara Bansal,Water Bottle,Pune,1214.81,5
+42,Vihaan Verma,Backpack,Bangalore,1539.75,1
+43,Reyansh Patel,Backpack,Delhi,1406.88,3
+44,Sara Bansal,Umbrella,Jaipur,2049.23,6
+45,Aisha Shah,Lamp,Hyderabad,316.57,1
+5,Anika Gupta,Wallet,Mumbai,2356.51,3
+16,Aarav Mehta,Headphones,Chennai,2993.92,1
+29,Aditya Iyer,Mouse,Bangalore,1810.64,1
+200,Dev Chopra,Pen,Chennai,1220.89,1
+201,Rudra Pillai,Notebook,Kolkata,1199.61,1
